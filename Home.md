@@ -1,10 +1,10 @@
 FAQ:
 
 * How to work around these Line wraps in the description field?
- - Open the file in Notepad++ and go to "Search" => "Replace..." => Check "Advanced (\n, \r, \t, \0, \x...)" => Write "\r\n" into the "Search for" Line and one whitespace into "Replace with" => Finally hit "Replace all" and save the file.
+ - Open the file in Notepad++ and go to "Search" => "Replace..." => Check "Advanced (\n, \r, \t, \0, \x...)" => Write "\r\n" into the "Search for" Line and one white space into "Replace with" => Finally hit "Replace all" and save the file.
 * Is there a command line switch for silent run?
  - Simply run "TeamViewer-API-Export-Helper.exe /?" and it will show up
- - As of now the Syntax is: /token <TeamViewer-User-Token> /run /save <Save-Directory>
+ - As of now the Syntax is: /token \<TeamViewer-User-Token\> /run /save \<Save-Directory\>
  - The GUI will show you the current state.
 * How can I use the command line switches?
  - Write a simple batch with a goto loop and a timeout 3600 or so to get a export every 3600 seconds.
